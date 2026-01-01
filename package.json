@@ -1,0 +1,27 @@
+{
+  "name": "leetcode-wrapped-2025",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^19.2.3",
+    "react-dom": "^19.2.3",
+    "@google/genai": "^0.3.0",
+    "recharts": "^2.13.0",
+    "lucide-react": "^0.454.0",
+    "framer-motion": "^12.0.0",
+    "canvas-confetti": "^1.9.3",
+    "@vercel/analytics": "^1.6.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.14.0",
+    "@vitejs/plugin-react": "^5.1.2",
+    "typescript": "~5.8.2",
+    "vite": "^7.3.0"
+  }
+}
